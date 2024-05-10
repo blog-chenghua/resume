@@ -11,7 +11,7 @@
     <link href="css/style.css" rel="stylesheet">
 </head>
 
-<body>
+<body style="display: none;">
 <!--[if IE]><p class="kill-ie">微软都放弃了IE，为啥你却还不放弃？</p><![endif]-->
 <a class=pdf href=resume.pdf><i class="iconfont icon-pdf"></i>PDF简历</a>
 <p class=last-modified>最后更新时间：2023年09月</p>
@@ -239,9 +239,10 @@
         if (password !== "0000") {
             // 密码不正确，跳转到另一个页面或者显示错误消息
             alert("Incorrect password. Access denied.");
-            window.location.href = "https://www.example.com/access-denied"; // 可以替换成其他页面的 URL
+            window.location.href = "https://blog-chenghua.github.io"; // 可以替换成其他页面的 URL
         } else {
-            // 密码正确，不执行任何操作，用户可以继续访问页面
+            // 密码正确，显示页面内容
+            document.body.style.display = "block";
         }
     };
 </script>
