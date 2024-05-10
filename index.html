@@ -15,8 +15,8 @@
 <!--[if IE]><p class="kill-ie">微软都放弃了IE，为啥你却还不放弃？</p><![endif]-->
 <a class=pdf href=resume.pdf><i class="iconfont icon-pdf"></i>PDF简历</a>
 <p class=last-modified>最后更新时间：2023年09月</p>
-<div class=content>
-    <div class=content-bd>
+<div id="main" class=content>
+    <div id="mainwrapper" class=content-bd>
         <div class=content-left>
             <section class=practice>
                 <header class=section-hd>
@@ -146,7 +146,7 @@
                     <div class=item>
                         <header class=item-hd>
                          <p class=section-content>
-                                计算机：系统集成项目管理工程师（中级）</em>
+                                计算机：系统集成项目管理工程师（中级）、MS Office高级应用与设计（良好）</em>
                         </p>
                         </header>
                     </div>
@@ -229,6 +229,22 @@
         <a class=footer-link href=https://blog-chenghua.github.io/resume/index_en.html target=_blank><i class="iconfont icon-link"></i>英文版简历</a>
     </footer>
 </div>
-</footer>
+
+<script>
+    // 在页面加载完成后执行的代码
+    window.onload = function() {
+        var password = prompt("Please enter the password:", "");
+
+        // 验证密码
+        if (password !== "0000") {
+            // 密码不正确，跳转到另一个页面或者显示错误消息
+            alert("Incorrect password. Access denied.");
+            window.location.href = "https://www.example.com/access-denied"; // 可以替换成其他页面的 URL
+        } else {
+            // 密码正确，不执行任何操作，用户可以继续访问页面
+        }
+    };
+</script>
+
 </body>
 </html>
